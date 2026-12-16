@@ -12,7 +12,7 @@
 
 
   <a href="https://vitudev.dev"><img src="https://img.shields.io/badge/vitudev.dev-000016?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmFmYWZhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPC9zdmc%2B" alt="vitudev.dev" /></a>
-  <a href="https://www.linkedin.com/in/alby-rodriguez"><img src="https://img.shields.io/badge/LinkedIn-000016?style=flat-square&logo=linkedin&logoColor=fafafa" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/alby-rodriguez"><img src="https://img.shields.io/badge/LinkedIn-000016?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iI2ZhZmFmYSIvPjxjaXJjbGUgY3g9IjcuNCIgY3k9IjcuNCIgcj0iMS42IiBmaWxsPSIjMDAwMDE2Ii8%2BPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSIyLjgiIGhlaWdodD0iOCIgZmlsbD0iIzAwMDAxNiIvPjxwYXRoIGQ9Ik0xMC42IDEwaDIuN3YxLjJjLjUtLjkgMS41LTEuNCAyLjctMS40IDIgMCAzLjEgMS4zIDMuMSAzLjdWMThoLTIuOHYtNC4xYzAtMS4xLS40LTEuNy0xLjMtMS43LS45IDAtMS42LjYtMS42IDEuOHY0aC0yLjh6IiBmaWxsPSIjMDAwMDE2Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <!-- <a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-000016?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" /></a> -->
 </div>
 
