@@ -187,7 +187,7 @@ const vitu = {
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=adobephotoshop" width="40" alt="Photoshop" /><br/><sub><sub>Photoshop</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=adobeillustrator" width="40" alt="Illustrator" /><br/><sub><sub>Illustrator</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=adobepremierepro" width="40" alt="Premiere" /><br/><sub><sub>Premiere</sub></sub></td>
-    <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=adobeaftereffects" width="40" alt="After Effects" /><br/><sub><sub>After Effects</sub></sub></td>
+    <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=adobeaftereffects" width="40" alt="After Effects" /><br/><sub><sub>A.Effects</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=figma" width="40" alt="Figma" /><br/><sub><sub>Figma</sub></sub></td>
     <td width="64"></td>
     <td width="64"></td>
