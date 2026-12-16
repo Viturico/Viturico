@@ -165,11 +165,11 @@ const vitu = {
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=git" width="40" alt="Git" /><br/><sub><sub>Git</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=github" width="40" alt="GitHub" /><br/><sub><sub>GitHub</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=debian" width="40" alt="Debian" /><br/><sub><sub>Debian</sub></sub></td>
+    <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=windows" width="40" alt="Windows" /><br/><sub><sub>Windows</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=wsl" width="40" alt="WSL" /><br/><sub><sub>WSL</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=visualstudiocode" width="40" alt="VS Code" /><br/><sub><sub>VS Code</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=pnpm" width="40" alt="pnpm" /><br/><sub><sub>pnpm</sub></sub></td>
     <td align="center" width="64"><img src="https://skills.syvixor.com/api/icons?i=prettier" width="40" alt="Prettier" /><br/><sub><sub>Prettier</sub></sub></td>
-    <td width="64"></td>
   </tr>
   <tr>
     <td align="right"><sub>Despliegue</sub></td>
