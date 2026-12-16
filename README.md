@@ -2,7 +2,7 @@
 <!-- CABECERA                                                              -->
 <!-- ===================================================================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000016,100:5C2FFE&height=190&section=header&text=Viturico&fontSize=40&fontColor=fafafa&fontAlignY=36&desc=Estudiante%20de%202%C2%BA%20de%20DAW%20%C2%B7%20De%20pr%C3%A1cticas%20en%20empresa&descAlignY=57&descSize=14&animation=fadeIn" alt="Viturico — DAW, de prácticas en empresa" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000016,100:5C2FFE&height=190&section=header&text=Viturico&fontSize=40&fontColor=fafafa&fontAlignY=36&desc=Estudiante%20de%20DAW%20%C2%B7%20De%20pr%C3%A1cticas%20en%20empresa&descAlignY=57&descSize=14&animation=fadeIn" alt="Viturico — DAW, de prácticas en empresa" />
 </div>
 
 <div align="center">
