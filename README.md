@@ -10,24 +10,20 @@
     <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=400&size=15&duration=3000&pause=1000&color=5C2FFE&center=true&vCenter=true&width=600&lines=margin%3A+0+auto%3B+%C2%B7+centrando+divs+cada+d%C3%ADa;Aprendiendo+React%2C+NestJS+y+PostgreSQL;Creando+Simplecast+y+PonGo;Siempre+aprendiendo+algo+nuevo" alt="margin: 0 auto; · Aprendiendo React, NestJS y PostgreSQL · Creando Simplecast y PonGo · Siempre aprendiendo algo nuevo" />
   </a>
 
-  <br/><br/>
 
   <a href="https://vitudev.dev"><img src="https://img.shields.io/badge/vitudev.dev-000016?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmFmYWZhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPC9zdmc%2B" alt="vitudev.dev" /></a>
   <a href="https://www.linkedin.com/in/alby-rodriguez"><img src="https://img.shields.io/badge/LinkedIn-000016?style=flat-square&logo=linkedin&logoColor=fafafa" alt="LinkedIn" /></a>
   <!-- <a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-000016?style=flat-square&logo=gmail&logoColor=fafafa" alt="Email" /></a> -->
 </div>
 
-<br/>
 
 ---
 
-<br/>
-
 <div align="center">
 
-<sub>SOBRE MÍ</sub>
+### **SOBRE MÍ**
 
-<br/><br/>
+<br/>
 
 Soy **Alby**, aunque en redes siempre he sido **Vitu**. Estudiante de **DAW** y ahora mismo de prácticas en empresa.
 
@@ -91,13 +87,13 @@ const vitu = {
 
 ---
 
-<br/>
+
 
 <div align="center">
 
-<sub>APRENDIENDO AHORA</sub>
+### **APRENDIENDO AHORA**
 
-<br/><br/>
+<br/>
 
 <img src="https://skills.syvixor.com/api/icons?i=react,vite,typescript,nestjs,typeorm,postgresql,docker,figma&perline=8" alt="React, Vite, TypeScript, NestJS, TypeORM, PostgreSQL, Docker, Figma" />
 
@@ -111,13 +107,13 @@ const vitu = {
 
 ---
 
-<br/>
+
 
 <div align="center">
 
-<sub>STACK</sub>
+### **STACK**
 
-<br/><br/>
+<br/>
 
 <table>
   <tr>
@@ -205,13 +201,13 @@ const vitu = {
 
 ---
 
-<br/>
+
 
 <div align="center">
 
-<sub>PROYECTOS</sub>
+### **PROYECTOS**
 
-<br/><br/>
+<br/>
 
 <table>
   <tr>
@@ -254,13 +250,12 @@ const vitu = {
 
 ---
 
-<br/>
 
 <div align="center">
 
-<sub>ACTIVIDAD</sub>
+### **ACTIVIDAD**
 
-<br/><br/>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Viturico&locale=es&hide_border=true&background=000016&ring=5C2FFE&fire=5C2FFE&currStreakNum=fafafa&currStreakLabel=5C2FFE&sideNums=fafafa&sideLabels=a1a1aa&dates=71717a&stroke=1c1a4a" />
